@@ -1,12 +1,14 @@
-# CS2 Red Alert Disconnect Script
+# Counter-Strike 2 | Red Alert Script
+
+### 🚀 Remote Disconnect, Reconnect, and Anti-AFK
 
 ***See disclaimer at the bottom!***
 
 A Python utility for Counter-Strike 2 that provides an instant, one-key disconnect hotkey (F9). Designed for emergency situations (like a siren/Tzeva Adom) where you need to immediately abandon the PC and head to a shelter (Mamad).
 
-The advanced version integrates with a Telegram bot, allowing you to manage technical timeouts, execute a remote reconnect, and trigger an anti-AFK loop right from your phone while waiting in the shelter. It supports multiple authorized Chat IDs so a spouse or family member can also control the script from their device.
+The advanced version integrates with a Telegram bot, allowing you to manage technical timeouts, execute a remote reconnect, and trigger an anti-AFK loop right from your phone while waiting in the shelter. It supports multiple authorized Chat IDs, so a spouse or family member can also control the script from their device.
 
-If for example you have a friend in the same match that didn't get an alert, and managed to take multiple tactical timeouts, he will be able to control when you reconnect.
+If, for example, you have a friend in the same match that didn't get an alert and managed to take multiple tactical timeouts, he will be able to control when you reconnect.
 
 ## Features
 
