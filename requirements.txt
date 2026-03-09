@@ -1,0 +1,7 @@
+pyautogui
+keyboard
+# Advanced script
+pyTelegramBotAPI
+python-dotenv
+# Building .exe
+# pyinstaller
