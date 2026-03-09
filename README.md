@@ -91,4 +91,5 @@ This uses PyInstaller to compile `advanced.py` into `advanced.exe` and moves it 
 ## Disclaimer / Anti-Cheat Warning
 
 Using hardware simulation libraries (`pyautogui`, `keyboard`) is generally safe for VAC but can be flagged by intrusive, kernel-level anti-cheats. If you play on third-party platforms like FACEIT, their anti-cheat may block the global keyboard hooks or flag the automated input.
+
 In any case - **Use the scripts at your own risk. You are the only one responsible for the affects of using this.**
